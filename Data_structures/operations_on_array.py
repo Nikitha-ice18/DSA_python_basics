@@ -76,5 +76,20 @@ if __name__=="__main__":
     insertAtIIndex(arr, index, val)
     print(*arr)
 
+##Inserting an element at the end of the array
+
+def insertAtEnd(arr, val):
+    arr.append(val)
+
+if __name__=="__main__":
+    arr=[1,2,3,4,5]
+    val=90
+
+    print("Array before insertion:")
+    print(*arr)
+
+    insertAtEnd(arr, val)
+    print("Array after insertion:")
+    print(*arr)
 
 
