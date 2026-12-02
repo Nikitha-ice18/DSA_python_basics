@@ -11,7 +11,7 @@ print()
 
 
 #Insert element at the beginning
-arr.insert(2, element)
+arr.insert(0, element)
 
 print("\nArray after insertion at the beginning")
 for i in range(len(arr)):
@@ -42,3 +42,39 @@ print("Array after insertion")
 for i in range(n+1):
     print(arr[i], end=" ")
 print()
+
+##Inserting an element at a given position in an array
+
+def insertAtIIndex(arr, index, val):
+    arr.insert(index, val)
+
+if __name__== "__main__":
+    arr=[1,2,3,4,5]
+    index=3
+    val=90
+
+    insertAtIIndex(arr, index, val)
+
+    print(*arr)
+
+
+#Custom method to insert an element at a given position in an array
+
+def insertAtIIndex(arr, index, val):
+    arr.append(0) # Increase the size of the array by 1
+
+    for i in range(len(arr) -1, index, -1):
+        arr[i] = arr[i-1]
+
+    arr[index] = val
+
+if __name__=="__main__":
+    arr=[1,2,3,4,5]
+    index=2
+    val=90
+
+    insertAtIIndex(arr, index, val)
+    print(*arr)
+
+
+
