@@ -1,7 +1,7 @@
 ##Binary search can be implemented in the following two ways:
 #Iterative Binary search algorithm
 #Recursive binary search algorithm
-'''
+
 def binarySearch(arr, x):
     low=0
     high =len(arr)-1
@@ -33,10 +33,10 @@ if __name__=="__main__":
         print("Element is present at index", result)
     else:
         print("Element is not present in array")
-'''
+
 
 ##Recursive binary search.It returns location of x in given array arr[low..high] is present, otherwise -1
-'''
+
 def binarySearch(arr, low, high, x):
 
     ##check base case
@@ -73,17 +73,4 @@ if __name__=="__main__":
     else:
         print("Element not found in array")
 
-'''
-##linear search
-def linearSearch(arr, x):
-    n=len(arr)
-    for i in range(0, n):
-        if (arr[i]==x):
-            return i
 
-    return -1
-
-my_list=[1,2,4,5,6,10]
-x=10
-result=linearSearch(my_list,x)
-print(result)
