@@ -114,3 +114,5 @@ calc=Calculator()
 calc.add(10)
 calc.add(5)
 print(calc.result)
+
+##NoTE: Double underscores do not provide absolute security,python uses name mangling to avoid accidental access.
